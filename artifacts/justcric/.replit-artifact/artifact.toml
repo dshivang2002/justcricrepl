@@ -15,11 +15,11 @@ paths = [ "/" ]
 localPort = 22488
 
 [services.development]
-run = "pnpm --filter @workspace/justcric run dev"
+run = "pnpm --filter justcric run dev"
 
 [services.production]
-build = [ "pnpm", "--filter", "@workspace/justcric", "run", "build" ]
-publicDir = "artifacts/justcric/dist/public"
+build = [ "pnpm", "--filter", "justcric", "run", "build" ]
+publicDir = "artifacts/justcric/dist"
 serve = "static"
 
 [[services.production.rewrites]]
