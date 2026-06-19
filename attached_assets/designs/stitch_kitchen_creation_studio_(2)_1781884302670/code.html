@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JUSTCRIC | Elite Teams</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "background": "#fbf8ff",
+                      "secondary-container": "#fed65b",
+                      "surface-container-lowest": "#ffffff",
+                      "outline-variant": "#bfc9c3",
+                      "surface-dim": "#dad9e3",
+                      "on-error": "#ffffff",
+                      "inverse-on-surface": "#f1effa",
+                      "on-primary-fixed-variant": "#0b513d",
+                      "outline": "#707974",
+                      "surface-bright": "#fbf8ff",
+                      "secondary-fixed": "#ffe088",
+                      "secondary-fixed-dim": "#e9c349",
+                      "surface-container-high": "#e8e7f1",
+                      "tertiary-container": "#6b342d",
+                      "inverse-surface": "#2f3038",
+                      "surface-variant": "#e3e1ec",
+                      "on-surface": "#1a1b22",
+                      "on-background": "#1a1b22",
+                      "on-tertiary-container": "#ea9e93",
+                      "surface-tint": "#2b6954",
+                      "error": "#ba1a1a",
+                      "on-secondary-container": "#745c00",
+                      "primary-container": "#064e3b",
+                      "secondary": "#735c00",
+                      "surface-container": "#eeedf7",
+                      "primary": "#003527",
+                      "on-surface-variant": "#404944",
+                      "error-container": "#ffdad6",
+                      "surface": "#fbf8ff",
+                      "surface-container-highest": "#e3e1ec",
+                      "primary-fixed": "#b0f0d6",
+                      "tertiary-fixed": "#ffdad5",
+                      "on-tertiary-fixed": "#380d08",
+                      "on-primary-fixed": "#002117",
+                      "surface-container-low": "#f4f2fd",
+                      "on-tertiary-fixed-variant": "#6e372f",
+                      "primary-fixed-dim": "#95d3ba",
+                      "on-primary": "#ffffff",
+                      "inverse-primary": "#95d3ba",
+                      "on-secondary": "#ffffff",
+                      "tertiary-fixed-dim": "#ffb4a9",
+                      "on-tertiary": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "on-secondary-fixed": "#241a00",
+                      "tertiary": "#4f1f19",
+                      "on-primary-container": "#80bea6",
+                      "on-secondary-fixed-variant": "#574500"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-desktop": "48px",
+                      "stack-lg": "32px",
+                      "gutter": "24px",
+                      "margin-mobile": "16px",
+                      "stack-md": "16px",
+                      "container-max": "1280px",
+                      "stack-sm": "8px",
+                      "unit": "4px"
+              },
+              "fontFamily": {
+                      "data-mono": ["Hanken Grotesk"],
+                      "body-lg": ["Hanken Grotesk"],
+                      "headline-md": ["Playfair Display"],
+                      "headline-sm": ["Playfair Display"],
+                      "body-md": ["Hanken Grotesk"],
+                      "label-caps": ["Hanken Grotesk"],
+                      "display-lg-mobile": ["Playfair Display"],
+                      "display-lg": ["Playfair Display"],
+                      "body-sm": ["Hanken Grotesk"]
+              },
+              "fontSize": {
+                      "data-mono": ["14px", {"lineHeight": "1", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                      "headline-sm": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .porcelain-gradient {
+            background: linear-gradient(180deg, #FFFFFF 0%, #FAFAFA 100%);
+        }
+        .emerald-glow {
+            box-shadow: 0 0 20px rgba(43, 105, 84, 0.08);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+        }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #bfc9c3; border-radius: 10px; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm px-margin-mobile md:px-margin-desktop h-16 flex items-center justify-between">
+<div class="flex items-center gap-4 cursor-pointer active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-primary" data-icon="menu">menu</span>
+<span class="font-headline-sm text-headline-sm tracking-widest text-primary uppercase">JUSTCRIC</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">HOME</a>
+<a class="font-label-caps text-label-caps text-primary font-bold" href="#">MATCHES</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">FEED</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">STATS</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">DASHBOARD</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer" data-icon="search">search</span>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant/50 cursor-pointer active:scale-95 transition-transform">
+<img class="w-full h-full object-cover" data-alt="A professional studio portrait of a sophisticated sports executive with a focused expression. The person has a clean-cut appearance, wearing a dark emerald blazer that coordinates with a luxury sports brand identity. The lighting is soft and directional, typical of high-end editorial photography, against a minimalist white gallery background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9wAAktuYTaXHN-Gykhx5iMVLa4VA1tsTKKjj07Pz_gPA4AiAIz0USbURNQJ82b5naclsyCzSFPRrJFAlLzd6VS4fzlCHn0fd3EduWk0pw-04TxyCNjNNMhipBKYJQxr78ZRlQsJjq0LYrpDqbXWUZ0KJVNkEXRa1PpipQtT3CGuJE__hUuZlrbdr-tiUw5wYb01_IkC-w303JK1qMaInxxZb1yDNlK1yje5NXiPrnjuf6u9qF5w9heqkTfEwJAmudAxS_dE5w700"/>
+</div>
+</div>
+</header>
+<main class="mt-16 pb-24 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg">
+<!-- Hero: Team of the Month -->
+<section class="relative mb-16">
+<div class="porcelain-gradient border border-outline-variant/20 rounded-xl overflow-hidden p-gutter md:p-12 flex flex-col md:flex-row items-center gap-12 emerald-glow">
+<div class="relative w-48 h-48 md:w-64 md:h-64 flex-shrink-0">
+<div class="absolute inset-0 bg-primary/5 rounded-full animate-pulse"></div>
+<img class="w-full h-full object-contain relative z-10" data-alt="A prestigious gold and emerald cricket team crest featuring a central shield with a classic bat and ball motif. The crest is designed with intricate, high-relief metallic textures, evoking the feel of a centuries-old gentleman's sporting club. It sits on a pristine porcelain-colored background with subtle directional light and elegant drop shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXZIi0P3SDPGrolNyxHhd1hiUFW7EfnkTIlWDprPwxAKm4Cz2Qo1Bi79h7auE-vTCk6iQk12NDQHpGWeQqjweu4bP_AU1yJV4OeOh0tA2G4rA0DTEScSuXqyKmU2hvxP_SEgQPZY1eqkW0H9nRoN_68-SAgYJDNAJW2E_jjOqoCpMqkRTSC_cANSCxVhlyI3K4Nebe_Q3Mj7lG_W2mQTH0G_5CNaPuXV26znS1K64jJlwteiUVFCXYzMcMACgOm8j9pq1VNWXZ9QQ"/>
+</div>
+<div class="flex-grow space-y-4 text-center md:text-left">
+<div class="inline-block px-3 py-1 bg-secondary-container/20 text-secondary font-label-caps text-label-caps rounded-full">TEAM OF THE MONTH</div>
+<h1 class="font-headline-md text-headline-md md:text-display-lg text-primary">The Emerald Kings</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Undefeated in the current Premier Season with a staggering 92% win rate. Their dominance in the mid-overs remains unparalleled in modern cricket history.</p>
+<div class="flex flex-wrap justify-center md:justify-start gap-8 pt-4">
+<div>
+<span class="block font-label-caps text-label-caps text-outline mb-1 uppercase">Current Rank</span>
+<span class="font-headline-sm text-headline-sm text-primary">#01 Global</span>
+</div>
+<div class="w-px h-12 bg-outline-variant/30 hidden sm:block"></div>
+<div>
+<span class="block font-label-caps text-label-caps text-outline mb-1 uppercase">Win Streak</span>
+<span class="font-headline-sm text-headline-sm text-primary">14 Matches</span>
+</div>
+<div class="w-px h-12 bg-outline-variant/30 hidden sm:block"></div>
+<div>
+<span class="block font-label-caps text-label-caps text-outline mb-1 uppercase">Avg RR</span>
+<span class="font-headline-sm text-headline-sm text-primary">8.42</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Filter -->
+<div class="flex overflow-x-auto pb-4 gap-4 mb-stack-lg no-scrollbar">
+<button class="flex-shrink-0 px-6 py-2 bg-primary text-on-primary rounded-full font-label-caps text-label-caps transition-all">ALL TEAMS</button>
+<button class="flex-shrink-0 px-6 py-2 border border-outline-variant/50 text-on-surface-variant hover:border-primary hover:text-primary rounded-full font-label-caps text-label-caps transition-all">INTERNATIONAL</button>
+<button class="flex-shrink-0 px-6 py-2 border border-outline-variant/50 text-on-surface-variant hover:border-primary hover:text-primary rounded-full font-label-caps text-label-caps transition-all">NATIONAL PRO</button>
+<button class="flex-shrink-0 px-6 py-2 border border-outline-variant/50 text-on-surface-variant hover:border-primary hover:text-primary rounded-full font-label-caps text-label-caps transition-all">LOCAL CLUBS</button>
+</div>
+<!-- Teams Grid: Bento Style -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- International Elite Section -->
+<div class="md:col-span-8 space-y-gutter">
+<h2 class="font-headline-sm text-headline-sm text-primary flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="public">public</span> International Elite
+                </h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<!-- Team Card 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 p-6 rounded-xl hover:shadow-md transition-all group">
+<div class="flex justify-between items-start mb-6">
+<div class="w-16 h-16 rounded-lg bg-surface-container p-2">
+<img class="w-full h-full object-contain" data-alt="A minimalist vector-style crest for a national cricket team featuring a stylized roaring lion in deep emerald green and navy blue. The design is clean and geometric, following high-end professional broadcast standards. The icon is centered on a pure white square background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAHRTzED1qV0k72UVbQ_BzRDUAjorI6u1gzYt0qAICT6t3hB9Y7rsHTFzNu6WOjQBnrUABmaiVW-UFzVV5Qn0UTOs6Dq-hYeBCNfk7jCgiq7Fyzy-7hpAiWFyqOeoFDy3ZTtymOaK9_odlwF9vf8xCO5E6AHT4SruRNpJSIMIYoO3MaUyB7KroNHtrauxolF5hXWZmjoJH87tQ9-IrvGySYPSsbUM40l_4Et9DsG5T_qRQvHCEK0gjivQWo_6vz6ZdjC1xOyTzq78"/>
+</div>
+<div class="text-right">
+<span class="font-label-caps text-label-caps text-outline block">WORLD RANK</span>
+<span class="font-data-mono text-data-mono text-primary text-xl">03</span>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-2 group-hover:text-primary transition-colors">Royal Bengal Tigers</h3>
+<div class="space-y-3">
+<div class="flex justify-between items-center text-sm">
+<span class="text-on-surface-variant">Win Rate</span>
+<span class="font-bold">78%</span>
+</div>
+<div class="w-full h-1 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="w-[78%] h-full bg-primary"></div>
+</div>
+</div>
+<div class="mt-6 flex gap-2">
+<button class="flex-1 py-2 border border-outline-variant/50 rounded-lg font-label-caps text-label-caps hover:bg-surface-container transition-colors">ROSTER</button>
+<button class="flex-1 py-2 bg-primary text-on-primary rounded-lg font-label-caps text-label-caps hover:opacity-90 transition-opacity">STATS</button>
+</div>
+</div>
+<!-- Team Card 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 p-6 rounded-xl hover:shadow-md transition-all group">
+<div class="flex justify-between items-start mb-6">
+<div class="w-16 h-16 rounded-lg bg-surface-container p-2">
+<img class="w-full h-full object-contain" data-alt="A sleek and modern cricket team emblem depicting an abstract swift bird in flight, rendered in shades of champagne gold and slate grey. The design uses fine hairline strokes and minimalist geometry, evoking a sense of speed and precision appropriate for a professional sports franchise." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJyyBAI1rNxl8JKFjWK2LwE6OY4J3BOGJiCkgmbee2QL4zwWQix6OH8NVQCT0U2ll1Q1JIP5LIBTU5OogsvZpq6XgIElJBxLWoDlW8PKOfB5oYS1bpZshQCnNzMlv78fLbRFW0jciikSWurN2gv-hfutTpYjPOEiFrvrC22HqmNZ2ZOp6FazzspYZBh4vPowp0HczyqeR7EZSp4fEd6jUU0rmGNKO7XS4462-aoe0h7rRj01ihqieVYNuFNAAZMmYHwUFJMtStcEk"/>
+</div>
+<div class="text-right">
+<span class="font-label-caps text-label-caps text-outline block">WORLD RANK</span>
+<span class="font-data-mono text-data-mono text-primary text-xl">05</span>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-2 group-hover:text-primary transition-colors">Southern Falcons</h3>
+<div class="space-y-3">
+<div class="flex justify-between items-center text-sm">
+<span class="text-on-surface-variant">Win Rate</span>
+<span class="font-bold">64%</span>
+</div>
+<div class="w-full h-1 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="w-[64%] h-full bg-secondary"></div>
+</div>
+</div>
+<div class="mt-6 flex gap-2">
+<button class="flex-1 py-2 border border-outline-variant/50 rounded-lg font-label-caps text-label-caps hover:bg-surface-container transition-colors">ROSTER</button>
+<button class="flex-1 py-2 bg-primary text-on-primary rounded-lg font-label-caps text-label-caps hover:opacity-90 transition-opacity">STATS</button>
+</div>
+</div>
+</div>
+</div>
+<!-- National Pro / Sidebar Stats -->
+<div class="md:col-span-4 space-y-gutter">
+<h2 class="font-headline-sm text-headline-sm text-primary flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="military_tech">military_tech</span> National Pro
+                </h2>
+<div class="bg-surface-container-low rounded-xl border border-outline-variant/20 p-6 divide-y divide-outline-variant/30">
+<!-- National Team Row 1 -->
+<div class="py-4 first:pt-0 last:pb-0 flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-white border border-outline-variant/30 p-2 overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-contain" data-alt="A minimalist crest for a cricket team featuring a rising sun and three vertical bars, using emerald and gold. Clean lines and professional typography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE7cBHTO7A5tmH9a7q_XdzvQRS4RT_sa6cETX0d2i0odVUgGEkIml-FILBrjFxeviMqRnZML2Ol89vgUzxR9hG1yFC_i1d-XHddH9Tae82xMA4nnMkgtpdB95rES65_N20Bstp-dddYyXQ6jSmffWlzsbE5RpJaGtvsPzD9pKlLFBEFVpuBjtEAn-FEnrkMdnbj93GhfwtYe1Sy5ENU3UmF9kpdApX-STNL1oMYvJeo9yFjrTnqO5I6kTQKxs9CnPjIpbaYIwzGlk"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-sm">Rising Stars SC</h4>
+<span class="text-xs text-on-surface-variant uppercase tracking-wider">National Div 1</span>
+</div>
+<div class="text-right">
+<span class="block font-data-mono text-xs text-primary">82 pts</span>
+<span class="text-[10px] text-green-600 font-bold">▲ 2</span>
+</div>
+</div>
+<!-- National Team Row 2 -->
+<div class="py-4 first:pt-0 last:pb-0 flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-white border border-outline-variant/30 p-2 overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-contain" data-alt="A modern, abstract sports logo showing a cricket ball with speed lines forming a dynamic curve. Deep navy and silver color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3m0jzbTde0X7oE7B4XCABDZz2SmCJ0zAwidcDFXCIMKCoHwdZhGGGXxpZyL_8XgFlIACyhH5_hwVG2QmQvhhelK8sdVo6lT4J732au74w-Lvlj8HnArDXeAdlrSepTXDThZQ0EvwCAArKqQpAVive2KkRk0AEOsbyaXVfUOqDGHPpIMgveG0jE_D64eTqCf9VKPJWTpCF_FPlSCuTUA84tmaOC_JjkdaTyGvyfcSJiboH8jtaVlWRwMNhe_8wVH74tVTISRJckJM"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-sm">Metropolis Titans</h4>
+<span class="text-xs text-on-surface-variant uppercase tracking-wider">National Div 1</span>
+</div>
+<div class="text-right">
+<span class="block font-data-mono text-xs text-primary">79 pts</span>
+<span class="text-[10px] text-red-600 font-bold">▼ 1</span>
+</div>
+</div>
+<!-- National Team Row 3 -->
+<div class="py-4 first:pt-0 last:pb-0 flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-white border border-outline-variant/30 p-2 overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-contain" data-alt="A sophisticated cricket emblem with a shield and two crossed bats in emerald green, set against a porcelain white circle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2S6RN9LpP6TWoPZ7Bhh6vkBVmMFJY2tQACah1fCxnUZgVvIyB8rOtWgtR1xiwp__Hu64TNt1wVG4EwpGJpKzkNUkw2BBJXBEZPUHC7PbVXBBJ0EfZzYiM736Y38737F1vRCF2-8bVMzkPnFH9R05rjdxPwfOulXAZP4GMSzuIuDm6qheRWkxnMed298NJ9Jx5fe9IxKyxsm3P0iVfxTfPuf3XmrF0Cj38NJ7l6NeXxwgr1olrhZPPF15l0EFrazVePZB8GI5JvvU"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-sm">North Peak XI</h4>
+<span class="text-xs text-on-surface-variant uppercase tracking-wider">National Div 2</span>
+</div>
+<div class="text-right">
+<span class="block font-data-mono text-xs text-primary">74 pts</span>
+<span class="text-[10px] text-on-surface-variant">0</span>
+</div>
+</div>
+</div>
+<!-- Call to Action Card -->
+<div class="relative rounded-xl overflow-hidden h-48 group cursor-pointer">
+<div class="absolute inset-0 bg-primary/40 group-hover:bg-primary/50 transition-colors z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="An atmospheric, cinematic shot of a pristine cricket stadium at twilight, with the floodlights just starting to glow. The lush emerald green grass is perfectly manicured, and the atmosphere is filled with a soft evening mist. High-end editorial aesthetic with deep shadows and vibrant highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCULT2Yv0afwXKAUlSLqV2z3_1Z7DxlMUv80FDgYhVeC8uTydpqDZVwmpTeNJc3owxzwjvHsUn4Ao3cof38RP1rsADkxjNwM1BjkWbLmS34PB0MIBUToJTEELu-PK1q2_YSCWx-mZ6A6J4mqrElethOYlqhDVuYrDh4wNATPtLGDGlNMcUY02KpFzGAcfUPqJ2bOogb0n3YVvfnYDvSldi0ubl4bY5fohBmKetJwBPq13Tjx8fxILnGpPbR9GwOCyYpbcFh03VUhJ0"/>
+<div class="absolute inset-0 z-20 p-6 flex flex-col justify-end">
+<h4 class="font-headline-sm text-white mb-1">Register Your Club</h4>
+<p class="text-white/80 text-sm">Join the JustCric elite ecosystem today.</p>
+</div>
+</div>
+</div>
+<!-- Local Pro Clubs - Horizontal Scroll or Grid -->
+<div class="md:col-span-12 mt-stack-lg">
+<div class="flex justify-between items-end mb-6">
+<h2 class="font-headline-sm text-headline-sm text-primary flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span> Local Pro Clubs
+                    </h2>
+<a class="font-label-caps text-label-caps text-primary hover:underline underline-offset-4" href="#">VIEW MAP</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Local Card 1 -->
+<div class="porcelain-gradient border border-outline-variant/30 p-4 rounded-xl flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container rounded-lg flex items-center justify-center font-bold text-primary">CC</div>
+<div>
+<h5 class="font-bold text-sm">Canyon Cavaliers</h5>
+<p class="text-xs text-on-surface-variant">District Rank: #02</p>
+</div>
+</div>
+<!-- Local Card 2 -->
+<div class="porcelain-gradient border border-outline-variant/30 p-4 rounded-xl flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container rounded-lg flex items-center justify-center font-bold text-primary">BP</div>
+<div>
+<h5 class="font-bold text-sm">Bayview Panthers</h5>
+<p class="text-xs text-on-surface-variant">District Rank: #04</p>
+</div>
+</div>
+<!-- Local Card 3 -->
+<div class="porcelain-gradient border border-outline-variant/30 p-4 rounded-xl flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container rounded-lg flex items-center justify-center font-bold text-primary">OW</div>
+<div>
+<h5 class="font-bold text-sm">Old Wharf XI</h5>
+<p class="text-xs text-on-surface-variant">District Rank: #09</p>
+</div>
+</div>
+<!-- Local Card 4 -->
+<div class="porcelain-gradient border border-outline-variant/30 p-4 rounded-xl flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container rounded-lg flex items-center justify-center font-bold text-primary">SS</div>
+<div>
+<h5 class="font-bold text-sm">Summit Strikers</h5>
+<p class="text-xs text-on-surface-variant">District Rank: #11</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Shell (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center py-2 px-margin-mobile bg-surface border-t border-outline-variant/30 z-50">
+<div class="flex flex-col items-center justify-center text-outline dark:text-outline-variant active:scale-90 transition-all duration-200">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-caps text-[10px]">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-bold bg-primary-fixed/20 rounded-full px-4 py-1 active:scale-90 transition-all duration-200">
+<span class="material-symbols-outlined" data-icon="sports_cricket">sports_cricket</span>
+<span class="font-label-caps text-[10px]">Matches</span>
+</div>
+<div class="flex flex-col items-center justify-center text-outline dark:text-outline-variant active:scale-90 transition-all duration-200">
+<span class="material-symbols-outlined" data-icon="dynamic_feed">dynamic_feed</span>
+<span class="font-label-caps text-[10px]">Feed</span>
+</div>
+<div class="flex flex-col items-center justify-center text-outline dark:text-outline-variant active:scale-90 transition-all duration-200">
+<span class="material-symbols-outlined" data-icon="leaderboard">leaderboard</span>
+<span class="font-label-caps text-[10px]">Stats</span>
+</div>
+<div class="flex flex-col items-center justify-center text-outline dark:text-outline-variant active:scale-90 transition-all duration-200">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-caps text-[10px]">Dashboard</span>
+</div>
+</nav>
+<!-- FAB Contextual (Only if primary action is needed) -->
+<button class="fixed bottom-24 right-8 md:bottom-12 md:right-12 w-14 h-14 bg-primary text-on-primary rounded-full shadow-lg flex items-center justify-center active:scale-90 transition-all z-40 group">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+<span class="absolute right-full mr-4 bg-primary text-white px-3 py-1 rounded-lg text-xs opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">Create Team</span>
+</button>
+<script>
+        // Micro-interactions for team cards
+        document.querySelectorAll('.group').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.classList.add('scale-[1.01]');
+            });
+            card.addEventListener('mouseleave', () => {
+                card.classList.remove('scale-[1.01]');
+            });
+        });
+
+        // Filter button toggles
+        const filterButtons = document.querySelectorAll('button.flex-shrink-0');
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-primary', 'text-on-primary');
+                    b.classList.add('border', 'border-outline-variant/50', 'text-on-surface-variant');
+                });
+                btn.classList.add('bg-primary', 'text-on-primary');
+                btn.classList.remove('border', 'border-outline-variant/50', 'text-on-surface-variant');
+            });
+        });
+    </script>
+</body></html>

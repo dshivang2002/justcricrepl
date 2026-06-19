@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JUSTCRIC | The Gentleman's Game Reimagined</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#fbf8ff",
+                    "secondary-container": "#fed65b",
+                    "surface-container-lowest": "#ffffff",
+                    "outline-variant": "#bfc9c3",
+                    "surface-dim": "#dad9e3",
+                    "on-error": "#ffffff",
+                    "inverse-on-surface": "#f1effa",
+                    "on-primary-fixed-variant": "#0b513d",
+                    "outline": "#707974",
+                    "surface-bright": "#fbf8ff",
+                    "secondary-fixed": "#ffe088",
+                    "secondary-fixed-dim": "#e9c349",
+                    "surface-container-high": "#e8e7f1",
+                    "tertiary-container": "#6b342d",
+                    "inverse-surface": "#2f3038",
+                    "surface-variant": "#e3e1ec",
+                    "on-surface": "#1a1b22",
+                    "on-background": "#1a1b22",
+                    "on-tertiary-container": "#ea9e93",
+                    "surface-tint": "#2b6954",
+                    "error": "#ba1a1a",
+                    "on-secondary-container": "#745c00",
+                    "primary-container": "#064e3b",
+                    "secondary": "#735c00",
+                    "surface-container": "#eeedf7",
+                    "primary": "#003527",
+                    "on-surface-variant": "#404944",
+                    "error-container": "#ffdad6",
+                    "surface": "#fbf8ff",
+                    "surface-container-highest": "#e3e1ec",
+                    "primary-fixed": "#b0f0d6",
+                    "tertiary-fixed": "#ffdad5",
+                    "on-tertiary-fixed": "#380d08",
+                    "on-primary-fixed": "#002117",
+                    "surface-container-low": "#f4f2fd",
+                    "on-tertiary-fixed-variant": "#6e372f",
+                    "primary-fixed-dim": "#95d3ba",
+                    "on-primary": "#ffffff",
+                    "inverse-primary": "#95d3ba",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb4a9",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed": "#241a00",
+                    "tertiary": "#4f1f19",
+                    "on-primary-container": "#80bea6",
+                    "on-secondary-fixed-variant": "#574500"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-desktop": "48px",
+                    "stack-lg": "32px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "stack-md": "16px",
+                    "container-max": "1280px",
+                    "stack-sm": "8px",
+                    "unit": "4px"
+            },
+            "fontFamily": {
+                    "data-mono": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-sm": ["Playfair Display"],
+                    "body-md": ["Hanken Grotesk"],
+                    "label-caps": ["Hanken Grotesk"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "body-sm": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "data-mono": ["14px", {"lineHeight": "1", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .luxury-shadow {
+            box-shadow: 0px 4px 20px rgba(0,0,0,0.04);
+        }
+        .hairline-border {
+            border: 0.5px solid #E4E4E7;
+        }
+        body {
+            cursor: default;
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(0, 53, 39, 0) 0%, rgba(0, 53, 39, 0.8) 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden selection:bg-primary-fixed selection:text-primary">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm px-margin-mobile md:px-margin-desktop h-16 flex items-center justify-between">
+<div class="flex items-center gap-stack-md">
+<span class="material-symbols-outlined text-primary cursor-pointer active:scale-95 transition-transform">menu</span>
+<span class="font-headline-sm text-headline-sm tracking-widest text-primary uppercase">JUSTCRIC</span>
+</div>
+<!-- Desktop Nav Items -->
+<div class="hidden md:flex items-center gap-gutter">
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary py-1" href="#">Home</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Matches</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Feed</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Stats</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Dashboard</a>
+</div>
+<div class="flex items-center gap-stack-sm">
+<span class="material-symbols-outlined text-outline cursor-pointer hover:text-primary transition-colors">search</span>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center cursor-pointer overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A professional studio portrait of a high-profile cricket analyst in a crisp white shirt, softly lit with a warm glow. The background is a minimalist, light-mode studio environment with emerald green accents. The image exudes authority, sophistication, and a modern sports media aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsa1YND9WYZId-AG9MrLN7ZPSwxJZ8YImw79Lrw5fnHcsArjTIX2bDM9v9MpqV2W3453_i0sRGoon5idXMUJX0Xbi4f_iSJ6v_P-XALoC8Vk5PapSPewdEQ6-0tlaI3s82_9xPr5nyB-3QQ2Auxul54i0NsPlW4JxjH7CHkYZ6cd3M_18yoQtD4HiYjzeE9jAHRtPu_93S9ZtnFiQzEEthHTQM47aCfBSMojVr-YE2U9IH71GO_epjQ1zy0SJmk6yUURk1F-m6jAY"/>
+</div>
+</div>
+</nav>
+<main class="pt-16 pb-24 md:pb-0">
+<!-- Hero Section -->
+<section class="relative w-full h-[618px] overflow-hidden group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-105" data-alt="An expansive, high-angle wide shot of a world-class cricket stadium during a grand final. The vibrant green pitch is perfectly manicured, and the packed stands are illuminated by brilliant floodlights under a twilight sky. The atmosphere is electric, captured with a cinematic lens and high-fidelity detail, embodying a premium and prestigious sporting event." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA_nig4fp8vnqLSOI0MSI90Xqk0bVx9GgmVAnnYNuFYImFps3iPj016r1tv6-khjmAZCtVMBNme5rq5EjGCYkAZ1YUr_ARwGn-c_nLTNcBQZxmlQnP0gkWvVj6LS9ORjw9xSGOx7d5wUD2KEem0WwVTpvGfsp3Y4xOkHArW870PR4JORT0Pnd3FluozS-B2vKLwVJbwzMKljxzngqzlaAJF4Iy85lRSCwzho56yVLAExBbw-GTNTKO901T95P_F1peyIp2NFBh-_ZA')">
+</div>
+<div class="absolute inset-0 hero-gradient"></div>
+<div class="absolute bottom-0 left-0 w-full p-margin-mobile md:p-margin-desktop text-white max-w-container-max mx-auto flex flex-col justify-end h-full">
+<div class="flex items-center gap-stack-sm mb-stack-sm">
+<span class="bg-error text-[10px] px-2 py-0.5 rounded-full font-bold uppercase tracking-wider animate-pulse">Live</span>
+<span class="font-label-caps text-label-caps opacity-90">World Championship Finals</span>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg leading-none mb-stack-md">The Pinnacle of <br/>Modern Cricket</h1>
+<p class="font-body-lg text-body-lg max-w-2xl opacity-90 mb-stack-lg">Experience the intensity, the history, and the precision of the game's greatest stage, delivered with unprecedented clarity and insight.</p>
+<div class="flex gap-gutter">
+<button class="bg-primary-container text-on-primary-container px-gutter py-stack-md rounded font-label-caps text-label-caps hover:bg-on-primary-container hover:text-primary transition-all active:scale-95">Explore Finals</button>
+<button class="border border-white/30 backdrop-blur-sm text-white px-gutter py-stack-md rounded font-label-caps text-label-caps hover:bg-white/10 transition-all active:scale-95">Live Commentary</button>
+</div>
+</div>
+</section>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg space-y-24">
+<!-- Quick Access Bento Grid -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<div class="luxury-shadow hairline-border bg-white p-stack-lg group cursor-pointer hover:bg-primary hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined text-primary group-hover:text-white mb-stack-sm text-3xl">emoji_events</span>
+<h3 class="font-headline-sm text-headline-sm">Tournaments</h3>
+<p class="font-body-sm text-body-sm opacity-60 group-hover:opacity-80">Global leagues &amp; Cups</p>
+</div>
+<div class="luxury-shadow hairline-border bg-white p-stack-lg group cursor-pointer hover:bg-primary hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined text-primary group-hover:text-white mb-stack-sm text-3xl">leaderboard</span>
+<h3 class="font-headline-sm text-headline-sm">Rankings</h3>
+<p class="font-body-sm text-body-sm opacity-60 group-hover:opacity-80">Official ICC standings</p>
+</div>
+<div class="luxury-shadow hairline-border bg-white p-stack-lg group cursor-pointer hover:bg-primary hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined text-primary group-hover:text-white mb-stack-sm text-3xl">groups</span>
+<h3 class="font-headline-sm text-headline-sm">Teams</h3>
+<p class="font-body-sm text-body-sm opacity-60 group-hover:opacity-80">Squad breakdowns</p>
+</div>
+<div class="luxury-shadow hairline-border bg-white p-stack-lg group cursor-pointer hover:bg-primary hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined text-primary group-hover:text-white mb-stack-sm text-3xl">person</span>
+<h3 class="font-headline-sm text-headline-sm">Players</h3>
+<p class="font-body-sm text-body-sm opacity-60 group-hover:opacity-80">Elite performance data</p>
+</div>
+</section>
+<!-- Upcoming Matches Section -->
+<section>
+<div class="flex justify-between items-end mb-stack-lg">
+<div>
+<span class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase mb-stack-sm block">Schedule</span>
+<h2 class="font-headline-md text-headline-md">Upcoming Encounters</h2>
+</div>
+<a class="font-label-caps text-label-caps text-primary border-b border-primary/20 pb-1 hover:border-primary transition-all" href="#">View Full Calendar</a>
+</div>
+<div class="space-y-stack-md">
+<!-- Match Card -->
+<div class="luxury-shadow hairline-border bg-white flex flex-col md:flex-row items-center justify-between p-stack-lg hover:border-primary-fixed transition-colors">
+<div class="flex flex-col items-center md:items-start gap-stack-sm mb-stack-md md:mb-0">
+<span class="font-label-caps text-label-caps text-outline">Tomorrow, 14:30 GMT</span>
+<div class="flex items-center gap-gutter">
+<div class="flex items-center gap-stack-md">
+<span class="font-headline-sm text-headline-sm">IND</span>
+<div class="w-8 h-8 rounded-full bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A minimalist circular icon of the Indian national flag colors with a subtle premium texture, set against a clean white background. High-end graphic design style for sports broadcasting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKch3TwFiAm6ft0Qrk0IF5QWdQ2j8N896gzpKjmTRNbFZduJ1F2w3qEtzjesqmme_VFxRjQ3h-E_lH8go6HNpXRA-DMSkuVrJbj-BPAQX932nYrWu-IdKwO-9hHh-f6rcNa2D-99Lffg2eqaOcjZjbfMb96PiajGyJmykzuSJfZQii30Rh0ZewYlOncI51ClWR3wcbLYwaizwFZqbnUATePD4Dw51WUq0IktlNE6ierue-I6_B3VaSrBpj051sGVy8Iu0DMJ5rBtk"/>
+</div>
+</div>
+<span class="font-label-caps text-label-caps text-outline italic">vs</span>
+<div class="flex items-center gap-stack-md">
+<div class="w-8 h-8 rounded-full bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A minimalist circular icon of the Australian national flag colors with a subtle premium texture, set against a clean white background. High-end graphic design style for sports broadcasting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEOUrit6wyZKEms7qYtnn3WXYDwLuW2hv9xlH7Ffs9-NnvUNxmHNZ-j54ZpHLQ2swqqs_qzmL5ZKf2-sZLlbM9rR6LkX4LKYD-ZwaRUNlsSe53Ul0RQGQRUdw8qumFQGiV_TfYo4Uy6P3II4TIhf6ydYdRdMxOpn2hn_eoeUcdwzDnJA2edmKL515jdDj8UyMC0ZVjp-3DF4uzUA2WvsRSrqfT7BEu7ZhWVvMLzrHROeSVnUSMEqAgT18YPMdNyMx7-8pCSJqfSiI"/>
+</div>
+<span class="font-headline-sm text-headline-sm">AUS</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-center md:items-center">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Lords Cricket Ground, London</span>
+<span class="font-label-caps text-label-caps text-primary-fixed-dim mt-stack-sm">Tickets Remaining: 124</span>
+</div>
+<div class="mt-stack-md md:mt-0">
+<button class="hairline-border px-gutter py-stack-md rounded font-label-caps text-label-caps hover:bg-primary hover:text-white transition-all">Set Reminder</button>
+</div>
+</div>
+<!-- Match Card -->
+<div class="luxury-shadow hairline-border bg-white flex flex-col md:flex-row items-center justify-between p-stack-lg hover:border-primary-fixed transition-colors">
+<div class="flex flex-col items-center md:items-start gap-stack-sm mb-stack-md md:mb-0">
+<span class="font-label-caps text-label-caps text-outline">Nov 12, 09:00 GMT</span>
+<div class="flex items-center gap-gutter">
+<div class="flex items-center gap-stack-md">
+<span class="font-headline-sm text-headline-sm">ENG</span>
+<div class="w-8 h-8 rounded-full bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A minimalist circular icon of the English flag colors with a subtle premium texture, set against a clean white background. High-end graphic design style for sports broadcasting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5mo_U2OGm92Lmu1U45dv_Ty4t3LjwKtHgttNGytaQ77Qx_OWsnbz7wjwD0yQLHX4NvY8VblE8-DbsCPFCN0ZDHrr8Fp4AQk5k5GFGVv6T00ZVk7krqonTU3XiW_lGhn2YW-9BynT3O7FxcNKFzBRRzZN2UY5HBPqQYTCBaQB4XIsgvE5Mewyl0br-JS82boCiNoRrDJacxGkrwmpYKpirJx0JmMPVzvDcoGtNEN5w5nPb9qS59_YdhSVlcwB5XKF7jYYn_TB9VLk"/>
+</div>
+</div>
+<span class="font-label-caps text-label-caps text-outline italic">vs</span>
+<div class="flex items-center gap-stack-md">
+<div class="w-8 h-8 rounded-full bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A minimalist circular icon of the South African flag colors with a subtle premium texture, set against a clean white background. High-end graphic design style for sports broadcasting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKbdf2pWI9KvHlYRDVvyL3wBUr_s402RA8OfiCimTO3UfN4xlNjBFJ1XXqdiVMGaSgf1jJ9bnJ2lNfSRLt-TmUwf8NKltjRWWoamlruqVUURmzUcfLQz7K7XyQcWgrFT3CRzOsKNMC2YTBzb5W5vc-6hsFjJSqDHMiRDO90l2X2CL_pvKmrEGcd4-dMq661EPChtUgN3pLRLIygAFKdKckKwa6OBkmsp7reZw549Wgx5TqLT94Xh3LF6FKL9p2gItj86WPzMyKQCc"/>
+</div>
+<span class="font-headline-sm text-headline-sm">RSA</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-center md:items-center">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Newlands Stadium, Cape Town</span>
+<span class="font-label-caps text-label-caps text-primary-fixed-dim mt-stack-sm">Series: Freedom Trophy</span>
+</div>
+<div class="mt-stack-md md:mt-0">
+<button class="hairline-border px-gutter py-stack-md rounded font-label-caps text-label-caps hover:bg-primary hover:text-white transition-all">Set Reminder</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Editorial Insights -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="md:col-span-2">
+<span class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase mb-stack-sm block">Editorial</span>
+<h2 class="font-headline-md text-headline-md mb-stack-lg">Prestigious Insights</h2>
+<div class="space-y-gutter">
+<article class="flex gap-gutter group cursor-pointer">
+<div class="w-1/3 aspect-[4/3] overflow-hidden rounded">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A focused editorial photograph of a seasoned cricket captain reflecting after a game. Soft morning light catches his silhouette in the locker room. The lighting is low-key and dramatic, with a focus on emotion and quiet authority. Light mode aesthetic with refined, minimalist surroundings." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKTkJI_FWl7KmsCy4dfT0zEDrX5gcMyIdGbrIKYYgCeizkuI0c5YL4rvZfhq_UCYbYCHbnP40eZEevXBNb-rXLqA18WyymmkZZIe0yMYKy_MzKxwIkj6E6vZD4o325Tr2CLJtFHBzB3xvwfHhidGUmsX0juT8d4XKAKzofcqCeYpta4vDmuldfSSEM4vFUitylovDYnQEm4jgTO5XqQ5TtUjkgoEUrbaUzzBwEObRsSAyI7dci5TZZLLRFVUMrtC4aOV1vpIiY4bA"/>
+</div>
+<div class="w-2/3 border-b border-outline-variant/30 pb-gutter">
+<span class="font-label-caps text-label-caps text-secondary mb-stack-sm block uppercase">The Long Form</span>
+<h3 class="font-headline-sm text-headline-sm mb-stack-sm group-hover:text-primary transition-colors">The Twilight of the Classic Captain: A Leadership Crisis?</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Exploring the tactical evolution of captaincy in an era dominated by rapid-fire data analytics and shifting player dynamics.</p>
+<div class="flex items-center gap-stack-sm mt-stack-md">
+<span class="font-label-caps text-[10px] text-outline">8 MIN READ</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-caps text-[10px] text-outline">BY SIR ALASTAIR COOK</span>
+</div>
+</div>
+</article>
+<article class="flex gap-gutter group cursor-pointer">
+<div class="w-1/3 aspect-[4/3] overflow-hidden rounded">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A macro shot of a worn red leather cricket ball with prominent white stitching, resting on sun-dappled green grass. The image uses a shallow depth of field to emphasize texture and heritage. Clean, high-end editorial lighting, light mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXw_XsUYw3xr-UIhSvTUHFf-uh9s9B2pElhYFwhedRwoCemDYiVz6_9uOnKr_z2s2jFvrMp7-IvtKBBTxt1kO_bDan3igFbySnJNZWTpYXlh_DhDMPiKreMQLukUepod4gKxkxj6x4MTQRa7xQoeeL8F5kxD0UB4Zn6Gz6aXXxaeDbVVTuxXvHYoaO87mzkLR9ITI1nZbKFk4Qqt4qTz9Ky14fmwuMP4fAnifB14Bh63lYB3riTeBcsMmTPjy_q0dbd80cervtvKU"/>
+</div>
+<div class="w-2/3 border-b border-outline-variant/30 pb-gutter">
+<span class="font-label-caps text-label-caps text-secondary mb-stack-sm block uppercase">Technical Analysis</span>
+<h3 class="font-headline-sm text-headline-sm mb-stack-sm group-hover:text-primary transition-colors">Reverse Swing: The Physics of Deception at 90mph</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">A masterclass in the aerodynamics of the red cherry and why modern bowlers are rediscovering old secrets.</p>
+<div class="flex items-center gap-stack-sm mt-stack-md">
+<span class="font-label-caps text-[10px] text-outline">12 MIN READ</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-caps text-[10px] text-outline">BY WASIM AKRAM</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+<!-- Top Performers Sidebar -->
+<aside class="luxury-shadow hairline-border bg-white p-stack-lg h-fit sticky top-24">
+<h3 class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase mb-stack-lg">Performers of the Week</h3>
+<div class="space-y-gutter">
+<div class="flex items-center gap-stack-md">
+<div class="w-14 h-14 rounded-full overflow-hidden hairline-border">
+<img class="w-full h-full object-cover" data-alt="A high-end player portrait of a top-tier athlete looking determined, captured with sharp focus and studio lighting. Soft gray background with a touch of emerald green color grading. Premium, athletic aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqXGf-s_I-YaE9lXrI6-Srf144clTlKa0XfQzR3h8WydmbDfRcqRe-tL10_jAerOxb0_JBoD-PIE4ggU2gnMa8Pdom1OJCIc-six9HQgzippK0Z_XlubK0fBlcwGZCniKLIgdNIkenOabWeNLYa3IwgUpS6Uacul4Hbgf--lyovxc5vLCnzgdWByZ_hhhswL_lH5Ym5td2D8JCVSArGI9q5-rMLa3fK1P0jR-y5Si-njDQqjcIQvFdSzKe_PrunlcXAjhzIBJyk80"/>
+</div>
+<div class="flex-1">
+<h4 class="font-headline-sm text-[16px] leading-tight">Virat Kohli</h4>
+<p class="font-body-sm text-body-sm text-outline">Ind • 124 (110) vs Aus</p>
+</div>
+<span class="font-data-mono text-data-mono text-primary font-bold">9.8</span>
+</div>
+<div class="flex items-center gap-stack-md">
+<div class="w-14 h-14 rounded-full overflow-hidden hairline-border">
+<img class="w-full h-full object-cover" data-alt="A high-end studio portrait of a fast bowler in mid-expression, showing intense concentration. The lighting is crisp and detailed, highlighting athletic features against a minimalist light background. Sophisticated sports media style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIjVyZRxFca_LrsdqC61Frpv22g_41YqvjxOsMJoWTQ15FrkvcXfUYB1BgCPqLtj4uKY-O79XewRkN5xveXjsy1Frh08lhcuUIvTW1AJT03cDFOgHrCjk7qGf0CGXtjvCjeGMG7-DYlTjAEiKCCRX0wbTzUY-GM2WbTKlSEm-xTBKej_aZ1DUys2nfhNrCw6Ye7thn7ql8w0cieNpqm1zUwir6u5sXLmUoKqgjOZaxDZjuhoau1ZTrdI9AD8LK-k03HurOf4oLhhk"/>
+</div>
+<div class="flex-1">
+<h4 class="font-headline-sm text-[16px] leading-tight">Shaheen Afridi</h4>
+<p class="font-body-sm text-body-sm text-outline">Pak • 5/32 vs Eng</p>
+</div>
+<span class="font-data-mono text-data-mono text-primary font-bold">9.5</span>
+</div>
+<div class="flex items-center gap-stack-md">
+<div class="w-14 h-14 rounded-full overflow-hidden hairline-border">
+<img class="w-full h-full object-cover" data-alt="A high-fidelity player portrait of an all-rounder in a white cricket kit, looking thoughtfully off-camera. The portrait is minimalist and elegant, using soft natural light in a prestigious club setting. White and porcelain tones dominate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiZvPbcGdLrszFmaGtUPZsi3Te33zBiMBimJfAEWoctagkxNw3H3W98KY-L8BV0FD17fXRffjVH_MhP60D2Nzjn5vXW46yEBNT1n_rcBT19pjI-40pdqk4Y1HBAd3xouSnlTBdyf0hIJa-QPYkCvUKKrs--2sY0OxVVEa-5DCk7fMWGAgfqpX4rs7yIIYLZZffyH42WOKXzRE7kI3TAWOvdFIKrRYqgL3NjiEpiPEUDP4IVjH4Ild9OpFdY4xOWKebzcowCQZwWQE"/>
+</div>
+<div class="flex-1">
+<h4 class="font-headline-sm text-[16px] leading-tight">Joe Root</h4>
+<p class="font-body-sm text-body-sm text-outline">Eng • 89* &amp; 2/15</p>
+</div>
+<span class="font-data-mono text-data-mono text-primary font-bold">9.2</span>
+</div>
+</div>
+<button class="w-full mt-stack-lg py-stack-md border border-primary/10 font-label-caps text-label-caps hover:bg-surface-container transition-all">Full Stat Center</button>
+</aside>
+</section>
+</div>
+<!-- Footer -->
+<footer class="bg-primary text-white py-16 mt-24">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="md:col-span-2">
+<span class="font-headline-sm text-headline-sm tracking-widest uppercase mb-stack-md block">JUSTCRIC</span>
+<p class="font-body-md text-body-md opacity-60 max-w-sm mb-stack-lg">Elevating the experience of the gentleman's game through precision data, elite journalism, and premium broadcast quality insights.</p>
+<div class="flex gap-stack-md">
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed transition-colors">public</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed transition-colors">alternate_email</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed transition-colors">notifications_active</span>
+</div>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps mb-stack-md text-secondary-fixed">Resources</h4>
+<ul class="space-y-stack-sm font-body-sm opacity-80">
+<li><a class="hover:opacity-100 transition-opacity" href="#">Media Kit</a></li>
+<li><a class="hover:opacity-100 transition-opacity" href="#">Player Directory</a></li>
+<li><a class="hover:opacity-100 transition-opacity" href="#">Archive</a></li>
+<li><a class="hover:opacity-100 transition-opacity" href="#">Data API</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps mb-stack-md text-secondary-fixed">Legal</h4>
+<ul class="space-y-stack-sm font-body-sm opacity-80">
+<li><a class="hover:opacity-100 transition-opacity" href="#">Privacy Policy</a></li>
+<li><a class="hover:opacity-100 transition-opacity" href="#">Terms of Service</a></li>
+<li><a class="hover:opacity-100 transition-opacity" href="#">Cookie Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mt-16 pt-stack-lg border-t border-white/10 flex justify-between items-center opacity-40 font-label-caps text-[10px]">
+<span>© 2024 JUSTCRIC INTERNATIONAL. ALL RIGHTS RESERVED.</span>
+<span>PART OF THE ELITE SPORTS NETWORK</span>
+</div>
+</footer>
+</main>
+<!-- Bottom Navigation Bar (Mobile only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center py-2 px-margin-mobile bg-surface/90 backdrop-blur-md border-t border-outline-variant/30 shadow-[0px_-4px_20px_rgba(0,0,0,0.04)] z-50">
+<div class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-bold bg-primary-fixed/20 rounded-full px-4 py-1 active:scale-90 transition-all duration-200 cursor-pointer">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-caps text-[10px]">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-outline dark:text-outline-variant hover:text-primary transition-all duration-200 cursor-pointer active:scale-90">
+<span class="material-symbols-outlined">sports_cricket</span>
+<span class="font-label-caps text-[10px]">Matches</span>
+</div>
+<div class="flex flex-col items-center justify-center text-outline dark:text-outline-variant hover:text-primary transition-all duration-200 cursor-pointer active:scale-90">
+<span class="material-symbols-outlined">dynamic_feed</span>
+<span class="font-label-caps text-[10px]">Feed</span>
+</div>
+<div class="flex flex-col items-center justify-center text-outline dark:text-outline-variant hover:text-primary transition-all duration-200 cursor-pointer active:scale-90">
+<span class="material-symbols-outlined">leaderboard</span>
+<span class="font-label-caps text-[10px]">Stats</span>
+</div>
+<div class="flex flex-col items-center justify-center text-outline dark:text-outline-variant hover:text-primary transition-all duration-200 cursor-pointer active:scale-90">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-caps text-[10px]">Dash</span>
+</div>
+</nav>
+<script>
+        // Micro-interactions for hovering cards
+        document.querySelectorAll('.luxury-shadow').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body></html>
