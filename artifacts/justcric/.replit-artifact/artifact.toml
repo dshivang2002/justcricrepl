@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "JustCric"
+version = "1.0.0"
+id = "artifacts/justcric"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22488
+
+[services.development]
+run = "pnpm --filter @workspace/justcric run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/justcric", "run", "build" ]
+publicDir = "artifacts/justcric/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22488"
+BASE_PATH = "/"
