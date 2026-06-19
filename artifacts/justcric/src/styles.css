@@ -1,0 +1,243 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+
+  --color-ticker: var(--ticker);
+  --color-live: var(--live);
+  --color-gold: var(--gold);
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Hanken Grotesk", system-ui, sans-serif;
+  --font-mono: "Hanken Grotesk", ui-monospace, monospace;
+}
+
+/* JustCric — ultra-premium light theme: porcelain + deep emerald + champagne gold */
+:root {
+  --radius: 0.5rem;
+
+  --background: #fbfbff;
+  --foreground: #1a1b22;
+
+  --card: #ffffff;
+  --card-foreground: #1a1b22;
+  --popover: #ffffff;
+  --popover-foreground: #1a1b22;
+
+  /* Deep emerald strip */
+  --ticker: #064e3b;
+
+  /* Deep Emerald #064E3B */
+  --primary: #064e3b;
+  --primary-foreground: #ffffff;
+
+  /* Champagne Gold #D4AF37 */
+  --accent: #b8972a;
+  --accent-foreground: #ffffff;
+  --gold: #d4af37;
+
+  --secondary: #f4f2fd;
+  --secondary-foreground: #1a1b22;
+  --muted: #eeedf7;
+  --muted-foreground: #707974;
+
+  --live: #dc2626;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+
+  --border: #e4e4e7;
+  --input: #ffffff;
+  --ring: #064e3b;
+}
+
+/* Dark variant — used explicitly on auth page */
+.theme-dark {
+  --background: #0e0e0c;
+  --foreground: #e5e2dd;
+  --card: #1c1c19;
+  --card-foreground: #e5e2dd;
+  --popover: #20201d;
+  --popover-foreground: #e5e2dd;
+  --ticker: #022c22;
+  --primary: #a7cfc0;
+  --primary-foreground: #0f372c;
+  --accent: #e9c176;
+  --accent-foreground: #412d00;
+  --gold: #e9c176;
+  --secondary: #2a2a27;
+  --secondary-foreground: #e5e2dd;
+  --muted: #20201d;
+  --muted-foreground: #8b928e;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #414845;
+  --input: #2a2a27;
+  --ring: #a7cfc0;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html,
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+
+  .input {
+    display: block;
+    width: 100%;
+    border-radius: 0.25rem;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-card);
+    padding: 0.625rem 0.75rem;
+    font-size: 0.875rem;
+    font-family: var(--font-sans);
+    color: var(--color-foreground);
+    outline: none;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+  .input::placeholder { color: var(--color-muted-foreground); }
+  .input:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-primary) 12%, transparent);
+  }
+}
+
+/* ---------- Component utilities ---------- */
+
+@utility font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+@utility font-score {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+@utility label-caps {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+@utility card-premium {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+@utility glow-primary {
+  box-shadow: 0 0 0 1px color-mix(in srgb, #064e3b 20%, transparent),
+    0 8px 32px -8px color-mix(in srgb, #064e3b 25%, transparent);
+}
+
+@utility text-gradient-emerald {
+  background: linear-gradient(135deg, #064e3b 0%, #0b7a5a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Keep old utility names for compatibility */
+@utility text-gradient-lime {
+  background: linear-gradient(135deg, #064e3b 0%, #0b7a5a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---------- Keyframes ---------- */
+
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes live-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, #dc2626 60%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 8px color-mix(in srgb, #dc2626 0%, transparent);
+  }
+}
+
+@keyframes live-glow {
+  0%, 100% {
+    box-shadow: 0 0 0 1px color-mix(in srgb, #064e3b 15%, transparent),
+      0 0 24px -4px color-mix(in srgb, #064e3b 15%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 1px color-mix(in srgb, #064e3b 25%, transparent),
+      0 0 40px -4px color-mix(in srgb, #064e3b 22%, transparent);
+  }
+}
+
+@keyframes score-flip {
+  0% { transform: translateY(0); opacity: 1; }
+  50% { transform: translateY(-8px); opacity: 0; }
+  51% { transform: translateY(8px); }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@utility animate-ticker {
+  animation: ticker-scroll 45s linear infinite;
+}
+
+@utility animate-live-pulse {
+  animation: live-pulse 1.8s ease-out infinite;
+}
+
+@utility animate-live-glow {
+  animation: live-glow 2.4s ease-in-out infinite;
+}
+
+@utility animate-score-flip {
+  animation: score-flip 0.4s ease-out;
+}
